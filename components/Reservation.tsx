@@ -2,6 +2,7 @@
 import React from 'react';
 import { WebImages } from '../types';
 import ReservationForm from './ReservationForm';
+import { whatsapp } from '../data/contacto';
 
 interface ReservationProps {
   webImages?: WebImages;
@@ -40,7 +41,7 @@ const Reservation: React.FC<ReservationProps> = ({ webImages }) => {
               Reservar Mesa
             </a>
             <a 
-              href="https://wa.me/543424066887" 
+              href={whatsapp('Hola, quiero hacer una consulta.')}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto border border-white/20 text-white px-12 py-6 rounded-full font-bold uppercase tracking-[0.2em] text-xs hover:bg-white/10 transition-all"

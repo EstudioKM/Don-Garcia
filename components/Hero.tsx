@@ -1,5 +1,6 @@
 import React from 'react';
 import { WebImages } from '../types';
+import { finDeAnioVigente } from '../data/contacto';
 
 import { motion } from 'motion/react';
 
@@ -58,6 +59,11 @@ const Hero: React.FC<HeroProps> = ({ webImages }) => {
         <p className="text-white/90 text-sm sm:text-base md:text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
           La tradición de los fuegos y el río en el corazón de un patrimonio histórico.
         </p>
+        {finDeAnioVigente() && (
+          <a href="#fin-de-anio" onClick={handleLinkClick} className="inline-block border-y border-gold py-3 px-2 mb-10 -mt-2 text-lg md:text-xl font-serif text-white hover:text-gold transition-colors">
+            Cena de Fin de Año, jueves 31 de diciembre. <span className="underline underline-offset-4">Ver el menú</span>
+          </a>
+        )}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <a href="#/reservar" onClick={handleReservationClick} className="w-full sm:w-auto bg-gold text-white px-12 py-3 border-2 border-gold rounded-sm hover:bg-transparent hover:text-gold transition-all duration-500 uppercase tracking-[0.2em] text-[11px] font-black shadow-lg">
             Reservar Mesa

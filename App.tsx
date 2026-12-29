@@ -6,6 +6,8 @@ import Reservation from './components/Reservation';
 import SommelierAssistant from './components/SommelierAssistant';
 import LocationSection from './components/LocationSection';
 import EventsSection from './components/EventsSection';
+import FinDeAnio from './components/FinDeAnio';
+import { whatsapp } from './data/contacto';
 import { seedReservations, seedLayout, seedSettings, seedCustomers } from './services/seedService';
 import { getRestaurantSettings, subscribeToRestaurantSettings } from './services/settingsRepository';
 import { RestaurantSettings } from './types';
@@ -128,6 +130,7 @@ const App: React.FC = () => {
     <>
       <Navbar onOpenSommelier={() => setIsSommelierPageOpen(true)} onOpenAdmin={() => setIsAdminOpen(true)} logo={settings?.webImages?.logo} />
       <Hero webImages={settings?.webImages} />
+      <FinDeAnio />
       
       <section id="about" className="py-24 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 md:gap-24 items-center reveal">
         <div className="relative">
@@ -196,7 +199,7 @@ const App: React.FC = () => {
               </p>
               <div className="flex gap-6">
                  <a href="https://www.instagram.com/dongarcia.sf/" className="text-stone-300 hover:text-gold transition-colors font-bold uppercase tracking-widest text-xs underline underline-offset-4">Instagram</a>
-                 <a href="#" className="text-stone-300 hover:text-gold transition-colors font-bold uppercase tracking-widest text-xs underline underline-offset-4">WhatsApp</a>
+                 <a href={whatsapp('Hola, quiero hacer una consulta.')} target="_blank" rel="noopener noreferrer" className="text-stone-300 hover:text-gold transition-colors font-bold uppercase tracking-widest text-xs underline underline-offset-4">WhatsApp</a>
               </div>
             </div>
             <div>
