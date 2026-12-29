@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { auth } from '../firebase';
 import { signOut } from 'firebase/auth';
 import AdminOrders from './admin/AdminOrders';
-import AdminMenuEditor from './admin/AdminMenuEditor';
+import Carta from './admin/Carta';
 import AdminSommelier from './admin/AdminSommelier';
 import AdminReservations from './admin/AdminReservations';
 import AdminReservationsList from './admin/AdminReservationsList';
@@ -18,8 +18,10 @@ interface AdminMenuProps {
 type AdminTab = 'reservations' | 'reservationsList' | 'customers' | 'analytics' | 'orders' | 'menu' | 'settings' | 'sommelier' | 'users';
 
 const AdminMenu: React.FC<AdminMenuProps> = ({ onClose }) => {
-  const [activeTab, setActiveTab] = useState<AdminTab>('reservations');
+  const [activeTab, setActiveTab] = useState<AdminTab>(() => window.location.hash === '#/panel/carta' ? 'menu' : 'reservations');
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+  const cartaVista = React.useRef(false); // abierta una vez, la Carta sigue ahí aunque se cambie de sección: no se cortan las fotos que están subiendo
+  cartaVista.current ||= activeTab === 'menu';
 
   const handleLogout = async () => {
     try {
@@ -56,6 +58,7 @@ const AdminMenu: React.FC<AdminMenuProps> = ({ onClose }) => {
 
   const handleTabClick = (tab: AdminTab) => {
     setActiveTab(tab);
+    window.history.replaceState(window.history.state, '', tab === 'menu' ? '#/panel/carta' : '#/panel');
     setIsSidebarOpen(false);
   };
 
@@ -130,7 +133,7 @@ const AdminMenu: React.FC<AdminMenuProps> = ({ onClose }) => {
                 {activeTab === 'customers' && <AdminCustomers />}
                 {activeTab === 'analytics' && <AdminAnalytics />}
                 {activeTab === 'orders' && <AdminOrders />}
-                {activeTab === 'menu' && <AdminMenuEditor />}
+                {cartaVista.current && <div hidden={activeTab !== 'menu'}><Carta /></div>}
                 {activeTab === 'settings' && <AdminSettings />}
                 {activeTab === 'sommelier' && <AdminSommelier />}
                 {activeTab === 'users' && <AdminUsers />}

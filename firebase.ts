@@ -1,9 +1,9 @@
 
 import { initializeApp } from "firebase/app";
-import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager } from "firebase/firestore";
-import { getAuth } from "firebase/auth";
+import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager, connectFirestoreEmulator } from "firebase/firestore";
+import { getAuth, connectAuthEmulator } from "firebase/auth";
 import { getAnalytics } from "firebase/analytics";
-import { getStorage } from "firebase/storage";
+import { getStorage, connectStorageEmulator } from "firebase/storage";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
@@ -16,15 +16,24 @@ const firebaseConfig = {
   measurementId: "G-13TLVZ4V72"
 };
 
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
+// Con VITE_BASE_DE_PRUEBA=1 (archivo .env.local) todo va a una base local de la Mac. Solo vale en desarrollo: la versión publicada nunca la usa.
+const BASE_DE_PRUEBA = import.meta.env.DEV && import.meta.env.VITE_BASE_DE_PRUEBA === '1';
 
-const db = initializeFirestore(app, {
+// Initialize Firebase
+const app = initializeApp(BASE_DE_PRUEBA ? { ...firebaseConfig, projectId: 'demo-dgcarta', storageBucket: 'demo-dgcarta.appspot.com' } : firebaseConfig);
+
+const db = initializeFirestore(app, BASE_DE_PRUEBA ? {} : {
   localCache: persistentLocalCache({tabManager: persistentMultipleTabManager()})
 });
 
 const auth = getAuth(app);
-const analytics = getAnalytics(app);
+const analytics = BASE_DE_PRUEBA ? null : getAnalytics(app);
 const storage = getStorage(app);
+
+if (BASE_DE_PRUEBA) {
+  connectFirestoreEmulator(db, '127.0.0.1', 8186);
+  connectAuthEmulator(auth, 'http://127.0.0.1:9196', { disableWarnings: true });
+  connectStorageEmulator(storage, '127.0.0.1', 9296);
+}
 
 export { app, db, auth, analytics, storage };

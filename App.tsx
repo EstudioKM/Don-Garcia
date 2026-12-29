@@ -36,7 +36,7 @@ const getRouteFromHash = () => {
 };
 
 const App: React.FC = () => {
-  const [isAdminOpen, setIsAdminOpen] = useState(false);
+  const [isAdminOpen, setIsAdminOpen] = useState(() => getRouteFromHash().startsWith('/panel')); // «#/panel» y «#/panel/carta» abren el panel directo
   const [isSommelierPageOpen, setIsSommelierPageOpen] = useState(false);
   const [route, setRoute] = useState(getRouteFromHash());
   const [settings, setSettings] = useState<RestaurantSettings | null>(null);
@@ -68,8 +68,10 @@ const App: React.FC = () => {
     }
     initializeData();
 
-    const handleHashChange = () => {
+    const handleHashChange = (e: HashChangeEvent) => {
       setRoute(getRouteFromHash());
+      if (getRouteFromHash().startsWith('/panel')) setIsAdminOpen(true);
+      else if (e.oldURL.includes('#/panel')) setIsAdminOpen(false);
     };
     window.addEventListener('hashchange', handleHashChange);
 
@@ -125,6 +127,11 @@ const App: React.FC = () => {
       }
     }
   }, [settings]);
+
+  const cerrarPanel = () => {
+    if (getRouteFromHash().startsWith('/panel')) window.location.hash = '/';
+    setIsAdminOpen(false);
+  };
 
   const renderMainPage = () => (
     <>
@@ -241,9 +248,9 @@ const App: React.FC = () => {
       <Suspense fallback={<LoadingScreen />}>
         {isAdminOpen ? (
           user ? (
-            <AdminMenu onClose={() => setIsAdminOpen(false)} />
-          ) : (
-            <Login onLoginSuccess={() => setIsAdminOpen(true)} onClose={() => setIsAdminOpen(false)} />
+            <AdminMenu onClose={cerrarPanel} />
+          ) : !isAuthReady ? <LoadingScreen /> : (
+            <Login onLoginSuccess={() => setIsAdminOpen(true)} onClose={cerrarPanel} />
           )
         ) : 
           isSommelierPageOpen ? <SommelierPage onClose={() => setIsSommelierPageOpen(false)} /> : 

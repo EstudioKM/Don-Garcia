@@ -30,14 +30,3 @@ export const getMenuFromDB = async () => {
     return REAL_MENU;
   }
 };
-
-export const saveMenuToDB = async (newMenuData: any) => {
-  try {
-    const docRef = doc(db, COLLECTION_NAME, DOC_ID);
-    await setDoc(docRef, newMenuData);
-    return true;
-  } catch (error) {
-    console.error("Error saving menu to Firebase:", error);
-    throw error;
-  }
-};

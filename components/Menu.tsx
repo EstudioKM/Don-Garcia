@@ -52,14 +52,14 @@ const Menu: React.FC<MenuProps> = ({ webImages }) => {
   }, [activeTab]);
 
   const tabToKeys: Record<TabType, string[]> = {
-    entradas: ['entradas', 'sugerencias'],
+    entradas: ['entradas', 'sugerencias', 'especialidades_de_la_casona'],
     pescados: ['pescados_de_rio', 'rio_a_la_parrilla', 'pescados_de_mar'],
     carnes: ['carnes_rojas', 'carnes_blancas', 'parrilla_ternera', 'parrilla_achuras_embutidos', 'parrilla_cerdo', 'parrilla_blancas'],
-    pastas: ['pastas_caseras', 'pastas_sin_tacc', 'salsas'],
+    pastas: ['pastas_caseras', 'pastas_sin_tacc', 'salsas', 'risottos'],
     guarniciones: ['guarniciones', 'ensaladas_especiales', 'menu_kids'],
     postres: ['postres_helados', 'postres_clasicos', 'cafeteria'],
     vinos: ['carta_de_vinos'],
-    bebidas: ['bebidas_sin_alcohol', 'tragos_clasicos', 'cervezas', 'whisky']
+    bebidas: ['bebidas_sin_alcohol', 'tragos_sin_alcohol', 'tragos_clasicos', 'cervezas', 'whisky']
   };
 
   const tabLabels: Record<TabType, string> = {
@@ -171,7 +171,7 @@ const Menu: React.FC<MenuProps> = ({ webImages }) => {
            <div className="flex flex-wrap justify-center gap-8 text-xs font-black text-gold uppercase tracking-[0.2em]">
               <span className="flex items-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-gold"></span>
-                Servicio de mesa: $1.500
+                Servicio de mesa: {formatPrice(menuData?.servicio?.[0]?.price) || '$2.500'}
               </span>
               <span className="flex items-center gap-3">
                 <span className="w-2 h-2 rounded-full bg-gold"></span>
