@@ -44,28 +44,22 @@ export const REAL_MENU: any = {
       "price": "$35.000"
     },
     {
-      "id": "entradas-8",
-      "name": "Carpaccio de salmón",
-      "description": "",
-      "price": "$30.000"
-    },
-    {
-      "id": "entradas-9",
-      "name": "Lengua a la vinagreta",
-      "description": "",
-      "price": "$20.000"
-    },
-    {
       "id": "entradas-10",
       "name": "Vitel toné",
       "description": "",
       "price": "$30.000"
     },
     {
+      "id": "entradas-20",
+      "name": "Salamín, queso y aceitunas",
+      "description": "",
+      "price": "$24.000"
+    },
+    {
       "id": "entradas-11",
       "name": "Mozzarella a la milanesa",
       "description": "Con olivas, ajos, tomates salteados y albahaca.",
-      "price": "$21.000"
+      "price": "$19.000"
     },
     {
       "id": "entradas-12",
@@ -86,16 +80,10 @@ export const REAL_MENU: any = {
       "price": "$20.500"
     },
     {
-      "id": "entradas-15",
-      "name": "Brie",
-      "description": "",
-      "price": "$19.000"
-    },
-    {
       "id": "entradas-16",
       "name": "Brie con tomate y albahaca",
       "description": "",
-      "price": "$20.000"
+      "price": "$22.500"
     },
     {
       "id": "entradas-17",
@@ -106,14 +94,14 @@ export const REAL_MENU: any = {
     {
       "id": "entradas-18",
       "name": "Rabas fritas",
-      "description": "En pan rallado, con dip de mayonesa de ajo.",
-      "price": "$28.500"
+      "description": "250 g, en pan rallado, con dip de mayonesa de ajo.",
+      "price": "$26.000"
     },
     {
       "id": "entradas-19",
       "name": "Langostinos rebozados",
-      "description": "En pan rallado.",
-      "price": "$36.500"
+      "description": "250 g, en pan rallado.",
+      "price": "$28.000"
     }
   ],
   "especialidades_de_la_casona": [
@@ -121,31 +109,37 @@ export const REAL_MENU: any = {
       "id": "especialidades_de_la_casona-1",
       "name": "Milanesa de entrecot con tallarines con crema",
       "description": "",
-      "price": "$36.000"
+      "price": "$34.000"
     },
     {
       "id": "especialidades_de_la_casona-2",
       "name": "Milanesa de entrecot con papas bastón",
       "description": "",
+      "price": "$34.000"
+    },
+    {
+      "id": "especialidades_de_la_casona-9",
+      "name": "Milanesa de entrecot a caballo",
+      "description": "Con papas bastón.",
       "price": "$36.000"
     },
     {
       "id": "especialidades_de_la_casona-3",
       "name": "Milanesa de entrecot a la napolitana",
       "description": "Con puré de papas o papas bastón.",
-      "price": "$38.000"
+      "price": "$36.000"
     },
     {
       "id": "especialidades_de_la_casona-4",
       "name": "Milanesa de entrecot a la fugazzeta",
       "description": "Con puré de papas o papas bastón.",
-      "price": "$38.000"
+      "price": "$36.000"
     },
     {
       "id": "especialidades_de_la_casona-5",
       "name": "Polenta de Julián",
       "description": "Con tuco y albóndigas.",
-      "price": "$31.000"
+      "price": "$25.000"
     },
     {
       "id": "especialidades_de_la_casona-6",
@@ -163,7 +157,7 @@ export const REAL_MENU: any = {
       "id": "especialidades_de_la_casona-8",
       "name": "Arroz con pollo",
       "description": "",
-      "price": "$37.500"
+      "price": "$32.000"
     }
   ],
   "sugerencias": [
@@ -194,13 +188,13 @@ export const REAL_MENU: any = {
     {
       "id": "sugerencias-5",
       "name": "Sándwich en baguette de mortadela",
-      "description": "Mortadela con pistachos, queso tybo y manteca saborizada. Con papas españolas.",
+      "description": "Baguette de 30 cm: mortadela con pistachos, queso tybo y manteca saborizada. Con papas españolas.",
       "price": "$25.000"
     },
     {
       "id": "sugerencias-6",
       "name": "Sándwich en baguette de jamón crudo",
-      "description": "Jamón crudo español, queso tybo, rúcula, tomate y aceite de oliva. Con papas españolas.",
+      "description": "Baguette de 30 cm: jamón crudo español, queso tybo, rúcula, tomate y aceite de oliva. Con papas españolas.",
       "price": "$32.000"
     }
   ],
@@ -208,7 +202,7 @@ export const REAL_MENU: any = {
     {
       "id": "pescados_de_rio-1",
       "name": "Surubí grillé",
-      "description": "Con papas noisette.",
+      "description": "350 g, con papas noisette.",
       "price": "$45.500"
     },
     {
@@ -220,37 +214,37 @@ export const REAL_MENU: any = {
     {
       "id": "pescados_de_rio-3",
       "name": "Surubí a la crema de limón",
-      "description": "Con papas noisette.",
+      "description": "350 g, con papas noisette.",
       "price": "$47.500"
     },
     {
       "id": "pescados_de_rio-4",
       "name": "Surubí a la crema de mostaza",
-      "description": "Con papas noisette.",
+      "description": "350 g, con papas noisette.",
       "price": "$47.500"
     },
     {
       "id": "pescados_de_rio-5",
       "name": "Surubí a la vasca",
-      "description": "Ajo y pimentón, con papas naturales.",
+      "description": "350 g, con ajo, pimentón y papas naturales.",
       "price": "$47.500"
     },
     {
       "id": "pescados_de_rio-6",
       "name": "Surubí Gran Paraná",
-      "description": "Relleno y rebozado, con crema de limón y papas españolas.",
+      "description": "350 g, relleno y rebozado, con crema de limón y papas españolas.",
       "price": "$47.500"
     },
     {
       "id": "pescados_de_rio-7",
       "name": "Surubí al paquete",
-      "description": "Con crema de champignones, cebollas salteadas con pimentón y papas noisette.",
+      "description": "350 g, con crema de champignones, cebollas salteadas con pimentón y papas noisette.",
       "price": "$49.500"
     },
     {
       "id": "pescados_de_rio-8",
       "name": "Surubí a la milanesa",
-      "description": "Con papas españolas.",
+      "description": "350 g, con papas españolas.",
       "price": "$45.500"
     }
   ],
@@ -259,51 +253,51 @@ export const REAL_MENU: any = {
       "id": "rio_a_la_parrilla-1",
       "name": "Pacú de criadero a la parrilla, despinado",
       "description": "Cada 500 g.",
-      "price": "$35.000"
+      "price": "$36.000"
     },
     {
       "id": "rio_a_la_parrilla-2",
       "name": "Boga a la parrilla, despinada",
       "description": "Cada 500 g.",
-      "price": "$30.000"
+      "price": "$32.000"
     },
     {
       "id": "rio_a_la_parrilla-3",
       "name": "Agregado: a la pizza o al queso azul",
       "description": "Cada 500 g.",
-      "price": "$12.000"
+      "price": "$9.000"
     }
   ],
   "pescados_de_mar": [
     {
       "id": "pescados_de_mar-1",
       "name": "Langostinos al ajillo",
-      "description": "350 g, con papas naturales.",
-      "price": "$45.000"
+      "description": "300 g, con papas naturales.",
+      "price": "$30.000"
     },
     {
       "id": "pescados_de_mar-2",
       "name": "Salmón rosado grillado",
-      "description": "400 g, con papas noisette.",
-      "price": "$55.000"
+      "description": "300 g, con papas noisette.",
+      "price": "$45.000"
     },
     {
       "id": "pescados_de_mar-3",
       "name": "Salmón rosado con crema de limón",
-      "description": "400 g, con verduras o papas fritas.",
-      "price": "$58.000"
+      "description": "300 g, con verduras o papas fritas.",
+      "price": "$48.000"
     },
     {
       "id": "pescados_de_mar-4",
       "name": "Trucha a la mostaza",
-      "description": "400 g, con papas naturales.",
-      "price": "$55.000"
+      "description": "300 g, con papas naturales.",
+      "price": "$48.000"
     },
     {
       "id": "pescados_de_mar-5",
       "name": "Trucha a la manteca negra",
-      "description": "400 g, con papas naturales.",
-      "price": "$55.000"
+      "description": "300 g, con papas naturales.",
+      "price": "$48.000"
     },
     {
       "id": "pescados_de_mar-6",
@@ -316,44 +310,44 @@ export const REAL_MENU: any = {
     {
       "id": "carnes_rojas-1",
       "name": "Lomo grillé",
-      "description": "450 g, con papas noisette.",
-      "price": "$39.500"
+      "description": "350 g, con papas noisette.",
+      "price": "$35.000"
     },
     {
       "id": "carnes_rojas-2",
       "name": "Lomo a la crema de mostaza",
-      "description": "450 g, con papas noisette.",
-      "price": "$42.500"
+      "description": "350 g, con papas noisette.",
+      "price": "$38.500"
     },
     {
       "id": "carnes_rojas-3",
       "name": "Lomo a la pimienta negra",
-      "description": "450 g, con papas naturales.",
-      "price": "$42.500"
+      "description": "350 g, con papas naturales.",
+      "price": "$38.500"
     },
     {
       "id": "carnes_rojas-4",
       "name": "Lomo a la crema y champignones",
-      "description": "450 g, con papas noisette.",
-      "price": "$43.000"
+      "description": "350 g, con papas noisette.",
+      "price": "$39.500"
     },
     {
       "id": "carnes_rojas-5",
       "name": "Entrecot grillé",
-      "description": "450 g, con papas noisette.",
-      "price": "$39.500"
+      "description": "350 g, con papas noisette.",
+      "price": "$33.000"
     },
     {
       "id": "carnes_rojas-6",
       "name": "Entrecot al disco",
-      "description": "450 g, con verduras salteadas y papas noisette.",
-      "price": "$43.500"
+      "description": "350 g, con verduras salteadas y papas noisette.",
+      "price": "$47.500"
     },
     {
       "id": "carnes_rojas-7",
       "name": "Entrecot a lo Don García",
-      "description": "450 g, con panceta, vino tinto, champignones y hongos. Con papas noisette.",
-      "price": "$44.500"
+      "description": "350 g, con panceta, vino tinto, champignones y hongos. Con papas noisette.",
+      "price": "$39.500"
     }
   ],
   "carnes_blancas": [
@@ -361,75 +355,81 @@ export const REAL_MENU: any = {
       "id": "carnes_blancas-1",
       "name": "Pollo grillé",
       "description": "Con papas noisette.",
-      "price": "$36.000"
+      "price": "$32.000"
     },
     {
       "id": "carnes_blancas-2",
       "name": "Pollo al ajillo",
       "description": "Con oliva, ajos, ají molido y vino blanco. Con papas noisette.",
-      "price": "$38.500"
+      "price": "$34.000"
     },
     {
       "id": "carnes_blancas-3",
       "name": "Pollo a la crema de champignones",
       "description": "Con papas noisette.",
-      "price": "$39.500"
+      "price": "$34.000"
     },
     {
       "id": "carnes_blancas-4",
       "name": "Pollo al disco",
       "description": "Con verduras salteadas y papas españolas.",
-      "price": "$38.500"
+      "price": "$34.000"
     },
     {
       "id": "carnes_blancas-5",
       "name": "Pollo a la mostaza y miel",
       "description": "Con papas españolas.",
-      "price": "$38.500"
+      "price": "$34.000"
     },
     {
       "id": "carnes_blancas-6",
       "name": "Milanesa de pollo",
       "description": "Con papas fritas.",
-      "price": "$36.000"
+      "price": "$32.000"
     }
   ],
   "parrilla_ternera": [
     {
       "id": "parrilla_ternera-1",
       "name": "Asado de tira",
-      "description": "750 g, con papas fritas.",
-      "price": "$63.000"
+      "description": "400 g, con papas fritas.",
+      "price": "$39.500"
     },
     {
       "id": "parrilla_ternera-2",
       "name": "Costillar a la estaca",
-      "description": "500 g, con papas fritas.",
-      "price": "$45.000"
+      "description": "400 g, con papas fritas. Sugerencia de fin de semana.",
+      "price": "$38.500"
     },
     {
       "id": "parrilla_ternera-3",
       "name": "Vacío a la estaca",
-      "description": "500 g, con papas fritas.",
-      "price": "$45.000"
+      "description": "400 g, con papas fritas. Sugerencia de fin de semana.",
+      "price": "$41.000"
     },
     {
       "id": "parrilla_ternera-4",
       "name": "Entraña",
-      "description": "400 g, con papas fritas.",
-      "price": "$45.000"
+      "description": "300 g, con papas fritas.",
+      "price": "$35.000"
     },
     {
       "id": "parrilla_ternera-5",
       "name": "Entrecot",
-      "description": "450 g, con papas fritas.",
-      "price": "$45.000"
+      "description": "300 g, con papas fritas.",
+      "price": "$33.000"
     },
     {
       "id": "parrilla_ternera-6",
       "name": "Bife de chorizo",
-      "description": "450 g, con papas fritas.",
-      "price": "$45.000"
+      "description": "300 g, con papas fritas.",
+      "price": "$33.000"
+    },
+    {
+      "id": "parrilla_ternera-7",
+      "name": "Parrilla Don García (para 2)",
+      "description": "Chorizo, chinchulín, morcilla, costilla y matambrito de cerdo. Con papas fritas o ensalada.",
+      "price": "$90.000"
     }
   ],
   "parrilla_achuras_embutidos": [
@@ -448,13 +448,13 @@ export const REAL_MENU: any = {
     {
       "id": "parrilla_achuras_embutidos-3",
       "name": "Molleja",
-      "description": "",
+      "description": "400 g.",
       "price": "$45.000"
     },
     {
       "id": "parrilla_achuras_embutidos-4",
       "name": "Chinchulín",
-      "description": "",
+      "description": "400 g.",
       "price": "$15.500"
     }
   ],
@@ -477,55 +477,49 @@ export const REAL_MENU: any = {
       "id": "pastas_caseras-1",
       "name": "Tallarines secos",
       "description": "",
-      "price": "$24.000"
+      "price": "$20.000"
     },
     {
       "id": "pastas_caseras-2",
       "name": "Canelones de espinaca",
       "description": "",
-      "price": "$28.000"
+      "price": "$22.000"
     },
     {
       "id": "pastas_caseras-3",
       "name": "Ravioles de espinaca",
       "description": "",
-      "price": "$28.000"
+      "price": "$22.000"
     },
     {
       "id": "pastas_caseras-4",
       "name": "Lasagna",
       "description": "Jamón cocido, queso, espinaca y carne picada.",
-      "price": "$32.500"
+      "price": "$28.000"
     },
     {
       "id": "pastas_caseras-5",
       "name": "Sorrentinos de osobuco",
-      "description": "",
-      "price": "$30.000"
+      "description": "Con hongos de pino y crema.",
+      "price": "$39.000"
     },
     {
       "id": "pastas_caseras-6",
       "name": "Sorrentinos de jamón y queso",
       "description": "",
-      "price": "$30.000"
+      "price": "$22.000"
     },
     {
       "id": "pastas_caseras-7",
       "name": "Cintas a la Caruso",
       "description": "Crema, champignones, jamón cocido y parmesano.",
-      "price": "$39.000"
+      "price": "$37.000"
     },
     {
       "id": "pastas_caseras-8",
       "name": "Sorrentinos Don García",
       "description": "Zapallo y queso azul, con salsa de crema, oliva, ajo, tomates cherry y albahaca.",
-      "price": "$44.000"
-    },
-    {
-      "id": "pastas_caseras-9",
-      "name": "Sorrentinos Di Mare",
-      "description": "Trucha desmenuzada con salsa de crema, ajo y pimienta negra.",
-      "price": "$46.000"
+      "price": "$39.000"
     }
   ],
   "pastas_sin_tacc": [
@@ -565,43 +559,37 @@ export const REAL_MENU: any = {
       "id": "salsas-1",
       "name": "Mixta, tuco o crema",
       "description": "",
-      "price": "$11.500"
+      "price": "$9.500"
     },
     {
       "id": "salsas-2",
       "name": "Bolognesa",
       "description": "Carne picada, tuco, perejil y ajo.",
-      "price": "$13.500"
+      "price": "$11.000"
     },
     {
       "id": "salsas-3",
       "name": "4 quesos",
       "description": "",
-      "price": "$13.500"
+      "price": "$11.000"
     },
     {
       "id": "salsas-4",
       "name": "Bagna cauda",
       "description": "Ajos, oliva, anchoas y crema.",
-      "price": "$13.500"
+      "price": "$12.000"
     },
     {
       "id": "salsas-5",
       "name": "Española",
       "description": "Tuco, hongos y arvejas.",
-      "price": "$13.500"
+      "price": "$12.000"
     },
     {
       "id": "salsas-6",
       "name": "Crema con champignones",
       "description": "",
-      "price": "$14.500"
-    },
-    {
-      "id": "salsas-7",
-      "name": "Hongos de pino y crema",
-      "description": "",
-      "price": "$15.500"
+      "price": "$12.500"
     },
     {
       "id": "salsas-8",
@@ -615,13 +603,13 @@ export const REAL_MENU: any = {
       "id": "risottos-1",
       "name": "Risotto con frutos de mar",
       "description": "",
-      "price": "$47.000"
+      "price": "$42.000"
     },
     {
       "id": "risottos-2",
       "name": "Risotto con hongos",
       "description": "",
-      "price": "$43.000"
+      "price": "$40.000"
     }
   ],
   "guarniciones": [
@@ -651,15 +639,15 @@ export const REAL_MENU: any = {
     },
     {
       "id": "guarniciones-5",
-      "name": "Tortilla de papas",
+      "name": "Tortilla de papas XL",
       "description": "",
-      "price": "$18.500"
+      "price": "$22.000"
     },
     {
       "id": "guarniciones-6",
       "name": "Tortilla de papa y cebolla",
       "description": "",
-      "price": "$20.500"
+      "price": "$22.000"
     },
     {
       "id": "guarniciones-7",
@@ -693,7 +681,7 @@ export const REAL_MENU: any = {
     },
     {
       "id": "guarniciones-12",
-      "name": "Rúcula y parmesano",
+      "name": "Rúcula y pategrás",
       "description": "",
       "price": "$18.000"
     },
@@ -941,25 +929,25 @@ export const REAL_MENU: any = {
       "id": "bebidas_sin_alcohol-5",
       "name": "Limonada de jengibre, menta y almíbar",
       "description": "Jarra.",
-      "price": "$16.000"
+      "price": "$13.000"
     },
     {
       "id": "bebidas_sin_alcohol-6",
       "name": "Limonada de pomelo, menta y almíbar",
       "description": "Jarra.",
-      "price": "$18.000"
+      "price": "$16.000"
     },
     {
       "id": "bebidas_sin_alcohol-7",
       "name": "Limonada de maracuyá, menta y almíbar",
       "description": "Jarra.",
-      "price": "$18.000"
+      "price": "$16.000"
     },
     {
       "id": "bebidas_sin_alcohol-8",
       "name": "Limonada de frutos rojos, menta y almíbar",
       "description": "Jarra.",
-      "price": "$18.000"
+      "price": "$16.000"
     }
   ],
   "tragos_sin_alcohol": [
@@ -987,13 +975,13 @@ export const REAL_MENU: any = {
       "id": "tragos_clasicos-1",
       "name": "Fernet Branca",
       "description": "Con Coca-Cola.",
-      "price": "$10.000"
+      "price": "$8.000"
     },
     {
       "id": "tragos_clasicos-2",
       "name": "Gancia batido",
       "description": "Con Sprite.",
-      "price": "$10.000"
+      "price": "$8.000"
     },
     {
       "id": "tragos_clasicos-3",
@@ -1022,8 +1010,8 @@ export const REAL_MENU: any = {
     {
       "id": "tragos_clasicos-7",
       "name": "Vermut Al Voleo",
-      "description": "Con soda o gaseosa de pomelo.",
-      "price": "$11.000"
+      "description": "Blanco, rosso o rosado, con soda o gaseosa de pomelo.",
+      "price": "$8.500"
     },
     {
       "id": "tragos_clasicos-8",
@@ -1064,10 +1052,16 @@ export const REAL_MENU: any = {
   ],
   "cervezas": [
     {
+      "id": "cervezas-5",
+      "name": "Heineken media pinta",
+      "description": "",
+      "price": "$4.000"
+    },
+    {
       "id": "cervezas-1",
       "name": "Heineken pinta",
       "description": "",
-      "price": "$9.500"
+      "price": "$8.000"
     },
     {
       "id": "cervezas-2",
@@ -1086,6 +1080,12 @@ export const REAL_MENU: any = {
       "name": "Copa de sidra 1888 tirada",
       "description": "",
       "price": "Consultar"
+    },
+    {
+      "id": "cervezas-6",
+      "name": "Sidra en lata",
+      "description": "",
+      "price": "$8.000"
     }
   ],
   "servicio": [
